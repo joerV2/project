@@ -16,7 +16,7 @@ class Window:
         self.root=root;self.events=queue.Queue();self.worker=None;self.bridge=None;self.mode='idle';self.closing=False;self.save_timer=None;self.session=uuid.uuid4().hex;self.session_identity=None;self.stop_requested=threading.Event();self.failure=''
         base=Path(sys.executable).parent if getattr(sys,'frozen',False) else Path(__file__).parent
         self.c,warning=read_settings(legacy=base/'bridge.json')
-        root.title('LLM Bridge');root.geometry('750x720');root.minsize(630,630)
+        root.title('ConspectToCards — LLM Bridge');root.geometry('750x720');root.minsize(630,630)
         root.columnconfigure(0,weight=1);root.rowconfigure(0,weight=1)
         style=ttk.Style(root)
         if 'vista' in style.theme_names():style.theme_use('vista')
@@ -24,7 +24,7 @@ class Window:
         style.configure('Title.TLabel',font=('Segoe UI',19,'bold'))
         style.configure('Status.TLabel',font=('Segoe UI',10,'bold'))
         panel=ttk.Frame(root,padding=18);panel.grid(sticky='nsew');panel.columnconfigure(0,weight=1);panel.rowconfigure(5,weight=1)
-        ttk.Label(panel,text='LLM Bridge',style='Title.TLabel').grid(row=0,column=0,sticky='w')
+        ttk.Label(panel,text='ConspectToCards — LLM Bridge',style='Title.TLabel').grid(row=0,column=0,sticky='w')
         ttk.Label(panel,text='Подключение локального LM Studio к облачному API проекта.').grid(row=1,column=0,sticky='w',pady=(2,14))
         self.vars={};self.fields=[];self.combos={};self.show_token=tk.BooleanVar(value=False)
         local=ttk.LabelFrame(panel,text='  LM Studio  ',padding=12);local.grid(row=2,column=0,sticky='ew',pady=(0,8));local.columnconfigure(1,weight=1)

@@ -24,7 +24,7 @@ export function WindowChrome({welcome=false,children}:{welcome?:boolean;children
   return()=>{disposed=true;unlisten?.();};
  },[native]);
  useEffect(()=>{if(!error)return;const t=window.setTimeout(()=>setError(''),5000);return()=>window.clearTimeout(t);},[error]);
- const brand=<div className="brand"><span className="brand-icon"><Logo/></span><div><h1>Конспект → Карточки</h1><p className="muted">Учебные коллекции</p></div></div>;
+ const brand=<div className="brand"><span className="brand-icon"><Logo/></span><div><h1>ConspectToCards</h1><p className="muted">Учебные коллекции</p></div></div>;
  if(!native)return welcome?null:<header>{brand}{children}</header>;
  const run=async(action:()=>Promise<void>)=>{try{await action();}catch(e){console.error('Window action:',e);setError('Не удалось выполнить действие с окном');}};
  const toggle=async()=>{const w=getCurrentWindow();await w.toggleMaximize();setMaximized(await w.isMaximized());};

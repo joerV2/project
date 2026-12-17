@@ -1,4 +1,4 @@
-# Bogush Cards API
+# ConspectToCards API
 
 FastAPI и PostgreSQL. В Pterodactyl запускать `main.py` (он вызывает `backend/start.sh`).
 

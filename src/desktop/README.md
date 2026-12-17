@@ -1,4 +1,4 @@
-# Bogush Cards Desktop 0.4.12
+# ConspectToCards Desktop 0.4.12
 
 Windows, Tauri 2, React, TypeScript. Для сборки необходимы Node.js/npm, Rust и компоненты сборки Tauri для Windows.
 
