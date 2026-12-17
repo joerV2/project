@@ -1,0 +1,26 @@
+# Local configuration and sensitive files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+/private/*
+!/private/settings.example.toml
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.sql.gz
+.bogush-venv/

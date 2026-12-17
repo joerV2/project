@@ -1,0 +1,14 @@
+import {describe,it,expect} from 'vitest';
+import {treeRows,branchIds,branchRecords,branchFingerprint,canMove,toggleBranch,depthOf,applyConfirmedDeletion,secondsLeft} from './tree';
+import {sortPending} from './syncOrder';
+import type {LocalRecord} from './types';
+const rec=(id:string,parent_id:string|null=null,kind:'deck'|'card'='deck',deck_id:string|null=null):LocalRecord=>({id,kind,name:id,parent_id,deck_id,front:'q',back:'a',deleted:false,version:1,revision:0,created_at:'',updated_at:'',dirty:false,stamp:'stamp-'+id});
+const ds=[rec('root'),rec('child','root'),rec('leaf','child'),rec('other')];
+describe('collection tree',()=>{
+ it('renders parents first, siblings at correct depth',()=>{expect(treeRows(ds).map(x=>[x.deck.id,x.depth])).toEqual([['other',0],['root',0],['child',1],['leaf',2]]);});
+ it('selects and deselects entire subtree independently of another root',()=>{const selected=toggleBranch(ds,new Set(['other']),'root',true);expect([...selected].sort()).toEqual(['child','leaf','other','root']);expect([...toggleBranch(ds,selected,'child',false)].sort()).toEqual(['other','root']);});
+ it('checks both nesting depth and height of a moved subtree',()=>{const deep=[...ds,rec('d1','other'),rec('d2','d1'),rec('d3','d2'),rec('d4','d3'),rec('d5','d4')];expect(depthOf(deep,'d5')).toBe(5);expect(canMove(deep,'root','d2')).toBe(true);expect(canMove(deep,'root','d3')).toBe(false);expect(canMove(deep,'root','leaf')).toBe(false);expect(canMove(deep,'leaf','d5')).toBe(false);});
+ it('includes all descendant cards but not unrelated or deleted ones',()=>{const rs=[...ds,rec('c1',null,'card','leaf'),rec('c2',null,'card','other'),{...rec('c3',null,'card','root'),deleted:true}];const branch=branchRecords(rs,'root');expect(branch.map(r=>r.id).sort()).toEqual(['c1','child','leaf','root']);expect(branchFingerprint(branch)).not.toBe(branchFingerprint([...branch,rec('new',null,'card','child')]));expect(branchFingerprint(branch)).toBe(branchFingerprint([...branch].reverse()));expect(branchIds(ds,'root').size).toBe(3);});
+ it('marks confirmed subtree tombstones in one update and refuses changed content',()=>{const rs=[...ds,rec('c1',null,'card','leaf'),rec('c2',null,'card','other')],f=branchFingerprint(branchRecords(rs,'root'));const next=applyConfirmedDeletion(rs,ds[0],f);expect(next.filter(r=>r.deleted).map(r=>r.id).sort()).toEqual(['c1','child','leaf','root']);expect(next.filter(r=>r.deleted).every(r=>r.dirty)).toBe(true);expect(next.find(r=>r.id==='c2')).toBe(rs[5]);expect(()=>applyConfirmedDeletion([...rs,rec('new',null,'card','root')],ds[0],f)).toThrow();expect(sortPending({cursor:0,records:next}).map(r=>r.id)).toEqual(['c1','leaf','child','root']);});
+ it('keeps the final delete disabled for exactly five seconds',()=>{expect([0,1000,2000,3000,4000,4999,5000].map(t=>secondsLeft(5000,t))).toEqual([5,4,3,2,1,1,0]);});
+});

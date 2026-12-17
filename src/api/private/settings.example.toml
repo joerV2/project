@@ -1,0 +1,26 @@
+# Скопируйте в settings.toml и заполните локально. Не публикуйте settings.toml.
+[database]
+host = "CHANGE_DB_HOST"
+port = 5432
+name = "CHANGE_DB_NAME"
+user = "CHANGE_DB_USER"
+password = "CHANGE_DB_PASSWORD"
+sslmode = "prefer"
+
+[auth]
+# Уникальный случайный секрет не менее 32 символов.
+jwt_secret = "CHANGE_JWT_SECRET"
+allow_public_register = false
+register_invite = "CHANGE_REGISTER_INVITE"
+
+[bootstrap_admin]
+# Для первичной настройки заполните оба поля, затем очистите их.
+email = ""
+password = ""
+
+[server]
+# Должен совпадать с allocation SERVER_PORT в Pterodactyl.
+port = 8000
+trusted_proxy_ips = ""
+# Укажите адрес своего сайта, если используете иной домен.
+cors_origins = ["https://bogushproject.punchcollective.xyz", "http://tauri.localhost", "https://tauri.localhost", "tauri://localhost", "http://localhost:5173", "http://127.0.0.1:5173"]

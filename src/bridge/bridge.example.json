@@ -1,0 +1,14 @@
+{
+  "api_url": "https://bogushproject.punchcollective.xyz/api",
+  "username": "example-bridge",
+  "key": "REPLACE_WITH_BRIDGE_KEY",
+  "lm_url": "http://127.0.0.1:1234",
+  "lm_api_key": "",
+  "models": {
+    "fast": "",
+    "smart": ""
+  },
+  "capacity": 1,
+  "context_length": 32768,
+  "unload_other_managed_models": false
+}

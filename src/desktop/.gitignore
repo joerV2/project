@@ -1,0 +1,26 @@
+# Local configuration and sensitive files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+node_modules/
+dist/
+coverage/
+/src-tauri/target/
+/src-tauri/ocr-runtime/
+/src-tauri/ocr-runtime-build/
+*.exe
+*.msi

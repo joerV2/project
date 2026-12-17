@@ -1,0 +1,14 @@
+[package]
+name = "bogush-cards"
+version = "0.4.12"
+edition = "2021"
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+[dependencies]
+tauri = { version = "2", features = [] }
+rfd = "0.15"
+
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "json", "stream"] }
+serde_json = "1"
+tokio = { version = "1", features = ["macros", "time", "process", "io-util"] }
+tokio-util = { version = "0.7", features = ["rt"] }
