@@ -1,0 +1,8 @@
+title: «Конспект → Карточки»
+description: Пользовательская документация
+lang: ru
+theme: jekyll-theme-cayman
+exclude:
+  - hld.puml
+  - hld.svg
+  - 'Документация проекта.txt'
