@@ -40,15 +40,17 @@
 
 ## 🛠 Технологии
 
-- **Язык:** Python 3.10+
-- **Интерфейс:** CustomTkinter / PyQt (десктоп), BeeWare / Kivy (мобильная версия)
-- **Парсинг:** `markdown`, `python-docx`, `re`, `csv`, `json`
-- **OCR (бесплатные локальные):**
-  - **Tesseract** — лёгкий OCR для печатного текста
-  - **EasyOCR / PaddleOCR** — нейросетевой OCR для сложных изображений
-  - **Ollama + vision-модель** — для распознавания рукописного текста
-- **LLM:** OpenAI API, Google Gemini, GigaChat, Ollama, LM Studio
-- **Инфраструктура:** VDS для проксирования LLM и обработки подписок
+- **Desktop:** Tauri 2, Rust, React, TypeScript, Vite;
+  локальное хранение в IndexedDB.
+- **Site:** HTML, CSS, JavaScript, Marked, MathJax.
+- **API:** Python, FastAPI, Uvicorn, SQLAlchemy, PostgreSQL.
+- **OCR:** Python, RapidOCR, PP-OCR, ONNX Runtime,
+  DirectML с резервным переходом на CPU.
+- **Извлечение материалов:** Mammoth, PDF.js, JSZip.
+- **LLM/VLM:** OpenAI-совместимый API, LM Studio,
+  LLM Bridge для облачной генерации.
+- **Развёртывание:** VDS Ubuntu, Nginx,
+  контейнеры Pterodactyl для API и PostgreSQL.
 
 ## 📌 Статус
 

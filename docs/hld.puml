@@ -1,52 +1,47 @@
-
 @startuml
 left to right direction
 skinparam componentStyle rectangle
-
 actor "Пользователь" as User
-actor "Администратор сервиса\n(будущий тариф)" as Admin
-
-rectangle "Приложение «Конспект → Карточки»" {
-    component "Десктопный интерфейс" as UI
-
-    component "Модуль импорта\nMD / DOCX / TXT" as Importer
-    component "Парсер Q&A" as Parser
-    component "Менеджер карточек\nпросмотр / редактирование" as Cards
-    component "Модуль экспорта\nCSV / JSON / Anki" as Exporter
-
-    component "OCR-модуль" as OCR
-    component "Адаптер LLM" as LLM
-    component "Настройки и выбор\nпровайдера" as Settings
-
-    database "Локальная файловая\nсистема" as FS
+actor "Администратор" as Admin
+rectangle "Desktop (Windows)" {
+    component "Tauri / React / TypeScript" as UI
+    component "Импорт / экспорт\nTXT, MD, CSV, TSV, JSON\nAnki / Quizlet (текст)" as Formats
+    component "Коллекции и карточки\nизучение, Markdown, LaTeX" as Cards
+    database "IndexedDB\nлокальные карточки" as LocalDB
+    component "Подготовка материалов\nDOCX, PDF, PPTX, TXT, MD, фото" as Material
+    component "RapidOCR / ONNX Runtime\nDirectML / CPU" as OCR
+    component "LLM/VLM-клиент\nкэш OCR, пакеты" as LLM
 }
-
-component "OCR Engine\nTesseract / EasyOCR" as OCRengine
-cloud "Внешние LLM API\nOpenAI / Gemini / GigaChat" as ExternalLLM
-node "Локальная LLM\nOllama / LM Studio" as LocalLLM
-cloud "Сервис подписки\n(будущий релиз)" as Subscription
-
+rectangle "Site (браузер)" {
+    component "HTML / CSS / JavaScript\nкарточки, импорт / экспорт,\nличный кабинет, админ-панель" as Web
+}
+node "VDS Ubuntu" {
+    component "Nginx\nсайт и reverse proxy" as Nginx
+    component "FastAPI\nавторизация, синхронизация,\nочередь LLM, тарифы" as API
+    database "PostgreSQL" as DB
+}
+node "Вычислительный узел" {
+    component "LLM Bridge" as Bridge
+    component "LM Studio / модель LLM/VLM" as Model
+}
+cloud "OpenAI-совместимый API\nпользователя (локальный или удалённый)" as Custom
 User --> UI
-
-UI --> Importer
-Importer --> FS : чтение файлов
-Importer --> Parser
-Parser --> Cards
-
+User --> Web
+Admin --> Web
+UI --> Formats
+Formats --> Cards
 UI --> Cards
-Cards --> Exporter
-Exporter --> FS : сохранение результата
-
-UI --> OCR : изображение
-OCR --> OCRengine : распознавание
+Cards --> LocalDB
+UI --> Material
+Material --> OCR : изображения
+Material --> LLM : извлечённый текст / изображения
 OCR --> LLM : распознанный текст
-
-UI --> LLM : неструктурированный текст
-LLM --> Settings : параметры провайдера
-LLM --> ExternalLLM : HTTPS API
-LLM --> LocalLLM : локальный API
-
-Admin --> Subscription : управление тарифом
-LLM ..> Subscription : интеграция в будущем
-
+LLM --> Cards : готовые карточки
+LLM --> Custom : запросы генерации
+UI --> Nginx : HTTPS / API
+Web --> Nginx : HTTPS / API
+Nginx --> API
+API --> DB
+Bridge --> Nginx : получение заданий / отчёт
+Bridge --> Model : генерация
 @enduml

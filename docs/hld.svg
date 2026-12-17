@@ -1,1 +1,267 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" data-diagram-type="DESCRIPTION" style="width:2192px;height:619px;background:#FFFFFF;" width="2192px" height="619px" viewBox="0 0 2192 619" zoomAndPan="magnify" preserveAspectRatio="none" contentStyleType="text/css"><?plantuml 1.2026.9beta4?><defs/><g font-family="sans-serif" lengthAdjust="spacing"><!--cluster Приложение «Конспект → Карточки»--><g class="cluster" data-qualified-name=".......... ......... . ........." id="ent0003" data-source-line="7"><rect x="156.1" y="7.16" width="2022.47" height="298" fill="none" style="stroke:#181818;stroke-width:1;" rx="2.5" ry="2.5"/><text x="1016.51" y="22.155" fill="#000" font-size="14" textLength="301.649" font-weight="700">Приложение «Конспект → Карточки»</text></g><!--entity UI--><g class="entity" data-qualified-name=".......... ......... . ..........UI" id="ent0004" data-source-line="8"><rect x="172.1" y="144.01" width="196.62" height="36.297" fill="#F1F1F1" style="stroke:#181818;stroke-width:0.5;" rx="2.5" ry="2.5"/><text x="182.1" y="167.005" fill="#000" font-size="14" textLength="176.62">Десктопный интерфейс</text></g><!--entity Importer--><g class="entity" data-qualified-name=".......... ......... . ..........Importer" id="ent0005" data-source-line="10"><rect x="550.09" y="78.87" width="143.259" height="52.594" fill="#F1F1F1" style="stroke:#181818;stroke-width:0.5;" rx="2.5" ry="2.5"/><text x="560.09" y="101.865" fill="#000" font-size="14" textLength="123.259">Модуль импорта</text><text x="560.09" y="118.162" fill="#000" font-size="14" textLength="117.954">MD / DOCX / TXT</text></g><!--entity Parser--><g class="entity" data-qualified-name=".......... ......... . ..........Parser" id="ent0006" data-source-line="11"><rect x="958.83" y="79.01" width="109.154" height="36.297" fill="#F1F1F1" style="stroke:#181818;stroke-width:0.5;" rx="2.5" ry="2.5"/><text x="968.83" y="102.005" fill="#000" font-size="14" textLength="89.154">Парсер Q&amp;A</text></g><!--entity Cards--><g class="entity" data-qualified-name=".......... ......... . ..........Cards" id="ent0007" data-source-line="12"><rect x="1327.09" y="46.87" width="226.705" height="52.594" fill="#F1F1F1" style="stroke:#181818;stroke-width:0.5;" rx="2.5" ry="2.5"/><text x="1337.09" y="69.865" fill="#000" font-size="14" textLength="150.685">Менеджер карточек</text><text x="1337.09" y="86.162" fill="#000" font-size="14" textLength="206.705">просмотр / редактирование</text></g><!--entity Exporter--><g class="entity" data-qualified-name=".......... ......... . ..........Exporter" id="ent0008" data-source-line="13"><rect x="1614.79" y="54.87" width="147.436" height="52.594" fill="#F1F1F1" style="stroke:#181818;stroke-width:0.5;" rx="2.5" ry="2.5"/><text x="1624.79" y="77.865" fill="#000" font-size="14" textLength="127.436">Модуль экспорта</text><text x="1624.79" y="94.162" fill="#000" font-size="14" textLength="120.429">CSV / JSON / Anki</text></g><!--entity OCR--><g class="entity" data-qualified-name=".......... ......... . ..........OCR" id="ent0009" data-source-line="15"><rect x="566.79" y="253.01" width="109.865" height="36.297" fill="#F1F1F1" style="stroke:#181818;stroke-width:0.5;" rx="2.5" ry="2.5"/><text x="576.79" y="276.005" fill="#000" font-size="14" textLength="89.865">OCR-модуль</text></g><!--entity LLM--><g class="entity" data-qualified-name=".......... ......... . ..........LLM" id="ent0010" data-source-line="16"><rect x="956.02" y="243.01" width="114.773" height="36.297" fill="#F1F1F1" style="stroke:#181818;stroke-width:0.5;" rx="2.5" ry="2.5"/><text x="966.02" y="266.005" fill="#000" font-size="14" textLength="94.773">Адаптер LLM</text></g><!--entity Settings--><g class="entity" data-qualified-name=".......... ......... . ..........Settings" id="ent0011" data-source-line="17"><rect x="1359.21" y="227.87" width="162.454" height="52.594" fill="#F1F1F1" style="stroke:#181818;stroke-width:0.5;" rx="2.5" ry="2.5"/><text x="1369.21" y="250.865" fill="#000" font-size="14" textLength="142.454">Настройки и выбор</text><text x="1369.21" y="267.162" fill="#000" font-size="14" textLength="88.293">провайдера</text></g><!--entity FS--><g class="entity" data-qualified-name=".......... ......... . ..........FS" id="ent0012" data-source-line="19"><path d="M1986.23,110.37 C1986.23,100.37 2074.402,100.37 2074.402,100.37 C2074.402,100.37 2162.575,100.37 2162.575,110.37 L2162.575,151.964 C2162.575,161.964 2074.402,161.964 2074.402,161.964 C2074.402,161.964 1986.23,161.964 1986.23,151.964 L1986.23,110.37" style="stroke:#181818;stroke-width:0.5;" fill="#F1F1F1"/><path d="M1986.23,110.37 C1986.23,120.37 2074.402,120.37 2074.402,120.37 C2074.402,120.37 2162.575,120.37 2162.575,110.37" style="stroke:#181818;stroke-width:0.5;" fill="none"/><text x="1996.23" y="137.365" fill="#000" font-size="14" textLength="156.345">Локальная файловая</text><text x="1996.23" y="153.662" fill="#000" font-size="14" textLength="60.402">система</text></g><!--entity User--><g class="entity" data-qualified-name="User" id="ent0001" data-source-line="4"><ellipse cx="57.55" cy="132.51" rx="8" ry="8" fill="#F1F1F1" style="stroke:#181818;stroke-width:0.5;"/><path d="M57.55,140.51 L57.55,167.51 M44.55,148.51 L70.55,148.51 M57.55,167.51 L44.55,182.51 M57.55,167.51 L70.55,182.51" style="stroke:#181818;stroke-width:0.5;" fill="none"/><text x="6" y="197.005" fill="#000" font-size="14" textLength="103.1">Пользователь</text></g><!--entity Admin--><g class="entity" data-qualified-name="Admin" id="ent0002" data-source-line="5"><ellipse cx="1013.404" cy="522.37" rx="8" ry="8" fill="#F1F1F1" style="stroke:#181818;stroke-width:0.5;"/><path d="M1013.404,530.37 L1013.404,557.37 M1000.404,538.37 L1026.404,538.37 M1013.404,557.37 L1000.404,572.37 M1013.404,557.37 L1026.404,572.37" style="stroke:#181818;stroke-width:0.5;" fill="none"/><text x="923.72" y="586.865" fill="#000" font-size="14" textLength="179.368">Администратор сервиса</text><text x="923.72" y="603.162" fill="#000" font-size="14" textLength="128.331">(будущий тариф)</text></g><!--entity OCRengine--><g class="entity" data-qualified-name="OCRengine" id="ent0013" data-source-line="22"><rect x="930.89" y="320.87" width="165.031" height="52.594" fill="#F1F1F1" style="stroke:#181818;stroke-width:0.5;" rx="2.5" ry="2.5"/><text x="940.89" y="343.865" fill="#000" font-size="14" textLength="82.954">OCR Engine</text><text x="940.89" y="360.162" fill="#000" font-size="14" textLength="145.031">Tesseract / EasyOCR</text></g><!--entity ExternalLLM--><g class="entity" data-qualified-name="ExternalLLM" id="ent0014" data-source-line="23"><path d="M1337.73,330.039 C1343.267,322.472 1347.82,323.525 1352.672,330.732 C1357.165,323.731 1362.149,323.688 1367.846,329.283 C1372.564,322.211 1378.526,322.993 1381.795,330.655 C1386.413,322.984 1393.698,322.853 1398.608,330.331 C1401.772,324.184 1408.268,323.364 1411.753,330 C1415.432,323.611 1421.773,322.787 1425.661,329.784 C1430.217,320.369 1435.49,321.478 1442.114,327.593 C1446.761,322.06 1451.99,321.491 1455.521,328.762 C1461.242,321.618 1465.948,321.595 1470.968,329.482 C1474.897,322.346 1481.406,322.885 1485.617,329.176 C1491.499,323.133 1496.883,322.606 1501.481,330.625 C1504.75,322.28 1511.287,321.282 1516.522,328.755 C1520.289,321.742 1526.184,322.294 1529.507,329.171 C1534.386,323.005 1540.929,322.062 1545.162,329.894 C1559.362,335.743 1559.431,345.53 1548.589,354.822 C1559.098,362.954 1556.244,371.021 1546.222,376.958 C1541.247,385.649 1536.326,384.207 1530.462,377.892 C1525.192,383.155 1520.133,384.549 1516.379,376.311 C1512.978,383.3 1506.777,383.954 1501.639,378.343 C1496.83,385.399 1491.091,384.607 1487.461,377.189 C1482.391,385.192 1477.226,386.118 1470.865,378.566 C1466.901,383.967 1461.202,385.498 1457.313,378.484 C1453.381,386.053 1446.794,385.894 1442.801,378.543 C1438.498,385.092 1432.164,386.858 1427.46,378.97 C1422.472,385.702 1414.381,385.906 1411.322,376.982 C1408.216,384.254 1401.1,384.613 1396.185,379.129 C1392.136,384.316 1385.54,384.384 1382.763,377.692 C1378.585,384.988 1371.623,385.674 1367.556,377.582 C1363.815,383.177 1358.087,383.361 1354.512,377.396 C1349.225,384.41 1343.854,383.545 1339.073,376.828 C1325.882,370.615 1324.774,361.532 1335.893,352.182 C1327.032,344.042 1325.853,336.458 1337.73,330.039" style="stroke:#181818;stroke-width:0.5;" fill="#F1F1F1"/><text x="1343.94" y="348.865" fill="#000" font-size="14" textLength="125.774">Внешние LLM API</text><text x="1343.94" y="365.162" fill="#000" font-size="14" textLength="193.006">OpenAI / Gemini / GigaChat</text></g><!--entity LocalLLM--><g class="entity" data-qualified-name="LocalLLM" id="ent0015" data-source-line="24"><polygon points="1354.37,428.87,1364.37,418.87,1526.502,418.87,1526.502,471.464,1516.502,481.464,1354.37,481.464,1354.37,428.87" fill="#F1F1F1" style="stroke:#181818;stroke-width:0.5;stroke-linejoin:miter;stroke-miterlimit:10;"/><line x1="1516.502" y1="428.87" x2="1526.502" y2="418.87" style="stroke:#181818;stroke-width:0.5;"/><line x1="1354.37" y1="428.87" x2="1516.502" y2="428.87" style="stroke:#181818;stroke-width:0.5;"/><line x1="1516.502" y1="428.87" x2="1516.502" y2="481.464" style="stroke:#181818;stroke-width:0.5;"/><text x="1369.37" y="451.865" fill="#000" font-size="14" textLength="111.61">Локальная LLM</text><text x="1369.37" y="468.162" fill="#000" font-size="14" textLength="132.132">Ollama / LM Studio</text></g><!--entity Subscription--><g class="entity" data-qualified-name="Subscription" id="ent0016" data-source-line="25"><path d="M1370.465,533.409 C1374.947,528.452 1379.542,527.579 1383.189,534.317 C1385.389,529.303 1390.313,528.965 1393.443,533.297 C1396.951,527.223 1401.762,527.78 1405.573,532.972 C1409.843,527.969 1413.529,528.259 1417.405,533.432 C1421.466,525.93 1426.141,526.192 1430.796,532.871 C1433.508,527.351 1438.318,527.208 1441.364,532.546 C1445.381,527.209 1450.418,527.443 1453.852,533.202 C1456.993,526.985 1462.825,527.861 1466.186,532.961 C1468.858,527.404 1473.364,528.333 1476.545,532.415 C1480.327,527.455 1485.127,526.803 1488.242,533.107 C1491.68,528.018 1497.618,527.557 1500.209,533.986 C1504.101,528.654 1507.84,529.304 1511.767,533.945 C1518.26,536.967 1518.793,541.054 1514.758,546.57 C1520.901,548.772 1522.535,552.112 1517.876,557.419 C1523.205,562.47 1520.418,567.938 1514.137,569.349 C1519.621,573.734 1518.453,578.398 1512.038,580.554 C1508.489,586.595 1504.526,586.604 1500.802,580.72 C1497.829,585.936 1492.311,586.388 1489.619,580.439 C1486.705,586.451 1480.818,588.351 1476.553,581.849 C1473.849,587.645 1468.909,589.063 1464.693,583.415 C1461.01,587.805 1456.988,588.4 1453.587,583.092 C1449.533,588.868 1445.684,588.42 1441.792,582.923 C1438.601,587.688 1434.048,588.5 1430.677,583.121 C1426.555,588.834 1421.196,588.11 1417.719,582.389 C1412.934,587.669 1408.941,586.452 1405.512,580.866 C1402.604,587.291 1398.756,588.209 1394.082,582.534 C1389.766,587.517 1386.026,587.563 1382.741,581.478 C1379.688,587.875 1373.627,587.57 1370.6,581.453 C1363.487,578.664 1362.087,574.968 1367.103,568.822 C1361.087,568.424 1358.187,563.535 1361.373,558.181 C1357.484,552.329 1359.945,546.344 1366.922,545.101 C1362.267,540.31 1364.46,534.97 1370.465,533.409" style="stroke:#181818;stroke-width:0.5;" fill="#F1F1F1"/><text x="1376.6" y="552.865" fill="#000" font-size="14" textLength="127.675">Сервис подписки</text><text x="1376.6" y="569.162" fill="#000" font-size="14" textLength="124.633">(будущий релиз)</text></g><!--link User to UI--><g class="link" data-entity-1="ent0001" data-entity-2="ent0004" id="lnk17" data-source-line="27" data-link-type="dependency"><path d="M109.59,162.16 C128.36,162.16 145.3,162.16 166.8,162.16" style="stroke:#181818;stroke-width:1;" fill="none" id="User-to-UI"/><polygon points="171.8,162.16,162.8,158.16,166.8,162.16,162.8,166.16,171.8,162.16" fill="#181818" style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/></g><!--link UI to Importer--><g class="link" data-entity-1="ent0004" data-entity-2="ent0005" id="lnk18" data-source-line="29" data-link-type="dependency"><path d="M369.18,146.21 C426.5,136.86 492.685,126.055 544.665,117.575" style="stroke:#181818;stroke-width:1;" fill="none" id="UI-to-Importer"/><polygon points="549.6,116.77,540.073,114.271,544.665,117.575,541.361,122.167,549.6,116.77" fill="#181818" style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/></g><!--link Importer to FS--><g class="link" data-entity-1="ent0005" data-entity-2="ent0012" id="lnk19" data-source-line="30" data-link-type="dependency"><path d="M693.53,118.59 C771.39,132.17 900.34,151.16 1012.4,151.16 C1012.4,151.16 1012.4,151.16 1689.51,151.16 C1791.29,151.16 1903.044,144.438 1980.814,138.698" style="stroke:#181818;stroke-width:1;" fill="none" id="Importer-to-FS"/><polygon points="1985.8,138.33,1976.53,135.003,1980.814,138.698,1977.119,142.982,1985.8,138.33" fill="#181818" style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/><text x="1388.94" y="147.227" fill="#000" font-size="13" textLength="103.784">чтение файлов</text></g><!--link Importer to Parser--><g class="link" data-entity-1="ent0005" data-entity-2="ent0006" id="lnk20" data-source-line="31" data-link-type="dependency"><path d="M693.74,103.71 C770.03,102.14 884.551,99.793 953.481,98.373" style="stroke:#181818;stroke-width:1;" fill="none" id="Importer-to-Parser"/><polygon points="958.48,98.27,949.4,94.456,953.481,98.373,949.564,102.455,958.48,98.27" fill="#181818" style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/></g><!--link Parser to Cards--><g class="link" data-entity-1="ent0006" data-entity-2="ent0007" id="lnk21" data-source-line="32" data-link-type="dependency"><path d="M1068.24,94.12 C1132.9,90.47 1238.128,84.532 1321.708,79.812" style="stroke:#181818;stroke-width:1;" fill="none" id="Parser-to-Cards"/><polygon points="1326.7,79.53,1317.489,76.044,1321.708,79.812,1317.94,84.031,1326.7,79.53" fill="#181818" style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/></g><!--link UI to Cards--><g class="link" data-entity-1="ent0004" data-entity-2="ent0007" id="lnk22" data-source-line="34" data-link-type="dependency"><path d="M305.49,143.55 C352.65,118.96 441.24,76.92 522.72,61.16 C807.91,6 1147.408,34.977 1321.698,56.507" style="stroke:#181818;stroke-width:1;" fill="none" id="UI-to-Cards"/><polygon points="1326.66,57.12,1318.218,52.047,1321.698,56.507,1317.238,59.986,1326.66,57.12" fill="#181818" style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/></g><!--link Cards to Exporter--><g class="link" data-entity-1="ent0007" data-entity-2="ent0008" id="lnk23" data-source-line="35" data-link-type="dependency"><path d="M1554.03,76.82 C1574.53,77.49 1590.433,78.007 1609.413,78.627" style="stroke:#181818;stroke-width:1;" fill="none" id="Cards-to-Exporter"/><polygon points="1614.41,78.79,1605.545,74.498,1609.413,78.627,1605.284,82.494,1614.41,78.79" fill="#181818" style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/></g><!--link Exporter to FS--><g class="link" data-entity-1="ent0008" data-entity-2="ent0012" id="lnk24" data-source-line="36" data-link-type="dependency"><path d="M1762.62,90.69 C1826.14,98.96 1913.332,110.314 1980.802,119.104" style="stroke:#181818;stroke-width:1;" fill="none" id="Exporter-to-FS"/><polygon points="1985.76,119.75,1977.352,114.621,1980.802,119.104,1976.319,122.554,1985.76,119.75" fill="#181818" style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/><text x="1793.23" y="91.227" fill="#000" font-size="13" textLength="162.494">сохранение результата</text></g><!--link UI to OCR--><g class="link" data-entity-1="ent0004" data-entity-2="ent0009" id="lnk25" data-source-line="38" data-link-type="dependency"><path d="M318.85,180.72 C342.66,189.77 372.04,200.53 398.72,209.16 C455.45,227.52 516.513,244.242 561.683,256.082" style="stroke:#181818;stroke-width:1;" fill="none" id="UI-to-OCR"/><polygon points="566.52,257.35,558.828,251.199,561.683,256.082,556.8,258.937,566.52,257.35" fill="#181818" style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/><text x="399.72" y="205.227" fill="#000" font-size="13" textLength="92.206">изображение</text></g><!--link OCR to OCRengine--><g class="link" data-entity-1="ent0009" data-entity-2="ent0013" id="lnk26" data-source-line="39" data-link-type="dependency"><path d="M676.9,281.73 C742.67,294.56 849.322,315.363 925.602,330.233" style="stroke:#181818;stroke-width:1;" fill="none" id="OCR-to-OCRengine"/><polygon points="930.51,331.19,922.442,325.542,925.602,330.233,920.911,333.394,930.51,331.19" fill="#181818" style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/><text x="770.72" y="294.227" fill="#000" font-size="13" textLength="103.771">распознавание</text></g><!--link OCR to LLM--><g class="link" data-entity-1="ent0009" data-entity-2="ent0010" id="lnk27" data-source-line="40" data-link-type="dependency"><path d="M676.9,269.77 C750.31,267.89 875.742,264.668 950.522,262.748" style="stroke:#181818;stroke-width:1;" fill="none" id="OCR-to-LLM"/><polygon points="955.52,262.62,946.42,258.852,950.522,262.748,946.626,266.85,955.52,262.62" fill="#181818" style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/><text x="751.72" y="261.227" fill="#000" font-size="13" textLength="141.185">распознанный текст</text></g><!--link UI to LLM--><g class="link" data-entity-1="ent0004" data-entity-2="ent0010" id="lnk28" data-source-line="42" data-link-type="dependency"><path d="M369.19,172.74 C491.94,186.41 708.87,211.84 893.72,240.16 C913.99,243.27 931.209,246.187 950.819,249.707" style="stroke:#181818;stroke-width:1;" fill="none" id="UI-to-LLM"/><polygon points="955.74,250.59,947.588,245.063,950.819,249.707,946.175,252.937,955.74,250.59" fill="#181818" style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/><text x="523.72" y="188.227" fill="#000" font-size="13" textLength="196.803">неструктурированный текст</text></g><!--link LLM to Settings--><g class="link" data-entity-1="ent0010" data-entity-2="ent0011" id="lnk29" data-source-line="43" data-link-type="dependency"><path d="M1071.29,260.23 C1145.26,259.01 1269.911,256.952 1353.951,255.572" style="stroke:#181818;stroke-width:1;" fill="none" id="LLM-to-Settings"/><polygon points="1358.95,255.49,1349.886,251.638,1353.951,255.572,1350.017,259.637,1358.95,255.49" fill="#181818" style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/><text x="1134.09" y="253.227" fill="#000" font-size="13" textLength="162.697">параметры провайдера</text></g><!--link LLM to ExternalLLM--><g class="link" data-entity-1="ent0010" data-entity-2="ent0014" id="lnk30" data-source-line="44" data-link-type="dependency"><path d="M1071.29,273.34 C1136.89,287.39 1241.391,309.763 1323.931,327.433" style="stroke:#181818;stroke-width:1;" fill="none" id="LLM-to-ExternalLLM"/><polygon points="1328.82,328.48,1320.857,322.685,1323.931,327.433,1319.182,330.507,1328.82,328.48" fill="#181818" style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/><text x="1182.09" y="284.227" fill="#000" font-size="13" textLength="66.447">HTTPS API</text></g><!--link LLM to LocalLLM--><g class="link" data-entity-1="ent0010" data-entity-2="ent0015" id="lnk31" data-source-line="45" data-link-type="dependency"><path d="M1064.92,279.69 C1078.15,285.94 1091.85,293.76 1103.09,303.16 C1120.69,317.88 1114.69,331.46 1133.09,345.16 C1198.69,394.04 1283.797,420.206 1349.267,434.606" style="stroke:#181818;stroke-width:1;" fill="none" id="LLM-to-LocalLLM"/><polygon points="1354.15,435.68,1346.219,429.84,1349.267,434.606,1344.501,437.653,1354.15,435.68" fill="#181818" style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/><text x="1165.59" y="341.227" fill="#000" font-size="13" textLength="99.963">локальный API</text></g><!--link Admin to Subscription--><g class="link" data-entity-1="ent0002" data-entity-2="ent0016" id="lnk32" data-source-line="47" data-link-type="dependency"><path d="M1103.51,562.66 C1113.49,562.87 1123.5,563.04 1133.09,563.16 C1205.97,564.08 1224.22,564.95 1297.09,563.16 C1317.87,562.65 1335.346,561.962 1356.156,560.952" style="stroke:#181818;stroke-width:1;" fill="none" id="Admin-to-Subscription"/><polygon points="1361.15,560.71,1351.967,557.151,1356.156,560.952,1352.354,565.142,1361.15,560.71" fill="#181818" style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/><text x="1142.09" y="559.227" fill="#000" font-size="13" textLength="146.574">управление тарифом</text></g><!--link LLM to Subscription--><g class="link" data-entity-1="ent0010" data-entity-2="ent0016" id="lnk33" data-source-line="48" data-link-type="dependency"><path d="M1070.99,278.49 C1083.1,284.57 1094.74,292.61 1103.09,303.16 C1142.83,353.42 1091.08,395.78 1133.09,444.16 C1190.73,510.55 1286.181,536.834 1356.281,547.844" style="stroke:#181818;stroke-width:1;stroke-dasharray:7,7;" fill="none" id="LLM-to-Subscription"/><polygon points="1361.22,548.62,1352.95,543.272,1356.281,547.844,1351.708,551.175,1361.22,548.62" fill="#181818" style="stroke:#181818;stroke-width:1;stroke-linejoin:miter;stroke-miterlimit:10;"/><text x="1135.59" y="440.227" fill="#000" font-size="13" textLength="159.053">интеграция в будущем</text></g><?plantuml-src VLLDJzj04BtxLwmuLEq1UkTGAGhGfeA6rg7Ya8j9t62Hh2FRI4LL9GAqjA8L2FNKKg6UUmcKG4A-97x1xb_eB-cRMTi44ZKYMNjtvitCcpTBrNqJYSWNWLTPZqJP2znIvFdI2ZSyMNS2foPAVgtkIrT6ThHLTGKPEB9ITItBAKL-8ARKgHgehlwYhh2UgwRUKIrwdn9EA5P2DqWDZzI5wgcswgksRkWTlSt60xqjT4Ery7fE1wfPb0_LcTvL5tfNVuPzHy2iYVEstdl4i9bopPEMbIP3MT2vwYA7IyH72DKIDx_LTspq0Jh4vhNU4Ny_7Wji0er3xwjhrRxfJebtbi0dBHQ0tv1IWto0C0J60VAWvAa-UEy1iACRfigSDUP-0ZSKG4oGMmyO0mwAyfRcn6Cnby-kOYci5XWZ1zSW0bltWKuvMIP8l7oGOUDb9mWdc9vmvItGVCdcAEwsKDHVb6e8cWP0w-4N7K02s22F9fVQfcFgec6GWsMTe1p-jpxz5SwDqGgpzcj0FxVpBx1av8R7IFDlunhle-MphwOffGIHhR4v5lM8CnsQ7eZ5nIMsn3fc-HEb6v4DL8UwBEZl76qyepGJAhZM3b19Vqr6izqeycGbD5cMdSXPSqAIs0-OWr4MUn_mXm8g8EzkhFp3eWGDB6vmseln5cphlMNThLRCouedtQ8ik24wYGa1J_DEk8Mpf7YNJQnIrTyi8_enjLP_YgMDaaLcELUK-RehCpbuFtKn4nuzU1Kdk-v4CUNWMpfLeaZwvSbbu110rQfJS-0FP3lQB7k-uTOl6UyaZr-teogevU1ko7CBZYTCBgchYyShCxdsvbfO2hmwtp8MNGzYUle9Jz1AZX_JGKWUU7V15hD2xpEnXe5Hxk_QnjDX5jun4auYc3V-vVTKbid3ICG6nFA1fC635KUccgwCKlbcmZS5f-REqiJJTNZ6dkc5PD5XR6IwIo7e6kJXWGlwSJjzgJarUu9XFxwLc9HhKbsQXV5WnV0G85cCDxgoVMV4n_p9Z_oJ6I2G8T-zJUYvnL07OjBefAuZYeFtiq9XsIQbfkU9e0YwEof5peKiBRxUJHuZSY4ATZaqSTIzRKVwpm5eFOupCpFccbpTwW_p-17sXxWFn8XUCRB_0000?></g></svg>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 2.42.4 (0)
+ -->
+<!-- Title: HLD Pages: 1 -->
+<svg width="1747pt" height="404pt"
+ viewBox="0.00 0.00 1747.22 403.80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 389.4)">
+<title>HLD</title>
+<polygon fill="white" stroke="transparent" points="-14.4,14.4 -14.4,-389.4 1732.82,-389.4 1732.82,14.4 -14.4,14.4"/>
+<g id="clust1" class="cluster">
+<title>cluster_desktop</title>
+<path fill="white" stroke="#94a3b8" d="M197.42,-180C197.42,-180 1698.42,-180 1698.42,-180 1704.42,-180 1710.42,-186 1710.42,-192 1710.42,-192 1710.42,-355 1710.42,-355 1710.42,-361 1704.42,-367 1698.42,-367 1698.42,-367 197.42,-367 197.42,-367 191.42,-367 185.42,-361 185.42,-355 185.42,-355 185.42,-192 185.42,-192 185.42,-186 191.42,-180 197.42,-180"/>
+<text text-anchor="middle" x="947.92" y="-353.4" font-family="DejaVu Sans" font-size="12.00">Desktop (Windows)</text>
+</g>
+<g id="clust2" class="cluster">
+<title>cluster_web</title>
+<path fill="white" stroke="#94a3b8" d="M172.42,-91C172.42,-91 348.42,-91 348.42,-91 354.42,-91 360.42,-97 360.42,-103 360.42,-103 360.42,-160 360.42,-160 360.42,-166 354.42,-172 348.42,-172 348.42,-172 172.42,-172 172.42,-172 166.42,-172 160.42,-166 160.42,-160 160.42,-160 160.42,-103 160.42,-103 160.42,-97 166.42,-91 172.42,-91"/>
+<text text-anchor="middle" x="260.42" y="-158.4" font-family="DejaVu Sans" font-size="12.00">Site (браузер)</text>
+</g>
+<g id="clust3" class="cluster">
+<title>cluster_server</title>
+<path fill="white" stroke="#94a3b8" d="M508.42,-91C508.42,-91 1189.42,-91 1189.42,-91 1195.42,-91 1201.42,-97 1201.42,-103 1201.42,-103 1201.42,-160 1201.42,-160 1201.42,-166 1195.42,-172 1189.42,-172 1189.42,-172 508.42,-172 508.42,-172 502.42,-172 496.42,-166 496.42,-160 496.42,-160 496.42,-103 496.42,-103 496.42,-97 502.42,-91 508.42,-91"/>
+<text text-anchor="middle" x="848.92" y="-158.4" font-family="DejaVu Sans" font-size="12.00">VDS Ubuntu</text>
+</g>
+<g id="clust4" class="cluster">
+<title>cluster_bridge</title>
+<path fill="white" stroke="#94a3b8" d="M229.92,-8C229.92,-8 638.42,-8 638.42,-8 644.42,-8 650.42,-14 650.42,-20 650.42,-20 650.42,-69 650.42,-69 650.42,-75 644.42,-81 638.42,-81 638.42,-81 229.92,-81 229.92,-81 223.92,-81 217.92,-75 217.92,-69 217.92,-69 217.92,-20 217.92,-20 217.92,-14 223.92,-8 229.92,-8"/>
+<text text-anchor="middle" x="434.17" y="-67.4" font-family="DejaVu Sans" font-size="12.00">Вычислительный узел</text>
+</g>
+<!-- user -->
+<g id="node1" class="node">
+<title>user</title>
+<ellipse fill="#ffffff" stroke="#475569" cx="59.71" cy="-182" rx="54.58" ry="18"/>
+<text text-anchor="middle" x="59.71" y="-179.5" font-family="DejaVu Sans" font-size="10.00">Пользователь</text>
+</g>
+<!-- ui -->
+<g id="node3" class="node">
+<title>ui</title>
+<path fill="#f1f5f9" stroke="#475569" d="M315.42,-249C315.42,-249 205.42,-249 205.42,-249 199.42,-249 193.42,-243 193.42,-237 193.42,-237 193.42,-225 193.42,-225 193.42,-219 199.42,-213 205.42,-213 205.42,-213 315.42,-213 315.42,-213 321.42,-213 327.42,-219 327.42,-225 327.42,-225 327.42,-237 327.42,-237 327.42,-243 321.42,-249 315.42,-249"/>
+<text text-anchor="middle" x="260.42" y="-228.5" font-family="DejaVu Sans" font-size="10.00">Tauri / React / TypeScript</text>
+</g>
+<!-- user&#45;&gt;ui -->
+<g id="edge1" class="edge">
+<title>user&#45;&gt;ui</title>
+<path fill="none" stroke="#64748b" d="M104.32,-192.75C128.33,-198.67 158.77,-206.18 186.31,-212.97"/>
+<polygon fill="#64748b" stroke="#64748b" points="185.86,-215.38 193.24,-214.68 187.03,-210.63 185.86,-215.38"/>
+</g>
+<!-- web -->
+<g id="node10" class="node">
+<title>web</title>
+<path fill="#f1f5f9" stroke="#475569" d="M340.42,-142.5C340.42,-142.5 180.42,-142.5 180.42,-142.5 174.42,-142.5 168.42,-136.5 168.42,-130.5 168.42,-130.5 168.42,-111.5 168.42,-111.5 168.42,-105.5 174.42,-99.5 180.42,-99.5 180.42,-99.5 340.42,-99.5 340.42,-99.5 346.42,-99.5 352.42,-105.5 352.42,-111.5 352.42,-111.5 352.42,-130.5 352.42,-130.5 352.42,-136.5 346.42,-142.5 340.42,-142.5"/>
+<text text-anchor="middle" x="260.42" y="-129.5" font-family="DejaVu Sans" font-size="10.00">HTML / CSS / JavaScript</text>
+<text text-anchor="middle" x="260.42" y="-118.5" font-family="DejaVu Sans" font-size="10.00">карточки, импорт / экспорт,</text>
+<text text-anchor="middle" x="260.42" y="-107.5" font-family="DejaVu Sans" font-size="10.00">личный кабинет, админ&#45;панель</text>
+</g>
+<!-- user&#45;&gt;web -->
+<g id="edge2" class="edge">
+<title>user&#45;&gt;web</title>
+<path fill="none" stroke="#64748b" d="M100.45,-169.8C123.83,-162.62 154.22,-153.3 182.15,-144.72"/>
+<polygon fill="#64748b" stroke="#64748b" points="183.22,-146.96 189.19,-142.56 181.78,-142.27 183.22,-146.96"/>
+</g>
+<!-- admin -->
+<g id="node2" class="node">
+<title>admin</title>
+<ellipse fill="#ffffff" stroke="#475569" cx="59.71" cy="-121" rx="59.92" ry="18"/>
+<text text-anchor="middle" x="59.71" y="-118.5" font-family="DejaVu Sans" font-size="10.00">Администратор</text>
+</g>
+<!-- admin&#45;&gt;web -->
+<g id="edge3" class="edge">
+<title>admin&#45;&gt;web</title>
+<path fill="none" stroke="#64748b" d="M119.53,-121C132.7,-121 147.03,-121 161.33,-121"/>
+<polygon fill="#64748b" stroke="#64748b" points="161.33,-123.45 168.33,-121 161.33,-118.55 161.33,-123.45"/>
+</g>
+<!-- formats -->
+<g id="node4" class="node">
+<title>formats</title>
+<path fill="#f1f5f9" stroke="#475569" d="M801.42,-327.5C801.42,-327.5 689.42,-327.5 689.42,-327.5 683.42,-327.5 677.42,-321.5 677.42,-315.5 677.42,-315.5 677.42,-296.5 677.42,-296.5 677.42,-290.5 683.42,-284.5 689.42,-284.5 689.42,-284.5 801.42,-284.5 801.42,-284.5 807.42,-284.5 813.42,-290.5 813.42,-296.5 813.42,-296.5 813.42,-315.5 813.42,-315.5 813.42,-321.5 807.42,-327.5 801.42,-327.5"/>
+<text text-anchor="middle" x="745.42" y="-314.5" font-family="DejaVu Sans" font-size="10.00">Импорт / экспорт</text>
+<text text-anchor="middle" x="745.42" y="-303.5" font-family="DejaVu Sans" font-size="10.00">TXT, MD, CSV, TSV, JSON</text>
+<text text-anchor="middle" x="745.42" y="-292.5" font-family="DejaVu Sans" font-size="10.00">Anki / Quizlet (текст)</text>
+</g>
+<!-- ui&#45;&gt;formats -->
+<g id="edge4" class="edge">
+<title>ui&#45;&gt;formats</title>
+<path fill="none" stroke="#64748b" d="M327.57,-241.27C417.09,-255.17 576.34,-279.9 669.96,-294.44"/>
+<polygon fill="#64748b" stroke="#64748b" points="669.84,-296.9 677.14,-295.55 670.6,-292.06 669.84,-296.9"/>
+</g>
+<!-- cards -->
+<g id="node5" class="node">
+<title>cards</title>
+<path fill="#f1f5f9" stroke="#475569" d="M1484.42,-328C1484.42,-328 1352.42,-328 1352.42,-328 1346.42,-328 1340.42,-322 1340.42,-316 1340.42,-316 1340.42,-304 1340.42,-304 1340.42,-298 1346.42,-292 1352.42,-292 1352.42,-292 1484.42,-292 1484.42,-292 1490.42,-292 1496.42,-298 1496.42,-304 1496.42,-304 1496.42,-316 1496.42,-316 1496.42,-322 1490.42,-328 1484.42,-328"/>
+<text text-anchor="middle" x="1418.42" y="-313" font-family="DejaVu Sans" font-size="10.00">Коллекции и карточки</text>
+<text text-anchor="middle" x="1418.42" y="-302" font-family="DejaVu Sans" font-size="10.00">изучение, Markdown, LaTeX</text>
+</g>
+<!-- ui&#45;&gt;cards -->
+<g id="edge6" class="edge">
+<title>ui&#45;&gt;cards</title>
+<path fill="none" stroke="#64748b" d="M291.44,-249.22C344.3,-279.53 458.34,-337 562.92,-337 562.92,-337 562.92,-337 1159.42,-337 1217.71,-337 1283,-330.1 1333.31,-323.28"/>
+<polygon fill="#64748b" stroke="#64748b" points="1333.71,-325.7 1340.31,-322.31 1333.04,-320.84 1333.71,-325.7"/>
+</g>
+<!-- material -->
+<g id="node7" class="node">
+<title>material</title>
+<path fill="#f1f5f9" stroke="#475569" d="M641.42,-249C641.42,-249 486.42,-249 486.42,-249 480.42,-249 474.42,-243 474.42,-237 474.42,-237 474.42,-225 474.42,-225 474.42,-219 480.42,-213 486.42,-213 486.42,-213 641.42,-213 641.42,-213 647.42,-213 653.42,-219 653.42,-225 653.42,-225 653.42,-237 653.42,-237 653.42,-243 647.42,-249 641.42,-249"/>
+<text text-anchor="middle" x="563.92" y="-234" font-family="DejaVu Sans" font-size="10.00">Подготовка материалов</text>
+<text text-anchor="middle" x="563.92" y="-223" font-family="DejaVu Sans" font-size="10.00">DOCX, PDF, PPTX, TXT, MD, фото</text>
+</g>
+<!-- ui&#45;&gt;material -->
+<g id="edge8" class="edge">
+<title>ui&#45;&gt;material</title>
+<path fill="none" stroke="#64748b" d="M327.59,-231C368.48,-231 421.64,-231 467.09,-231"/>
+<polygon fill="#64748b" stroke="#64748b" points="467.31,-233.45 474.31,-231 467.31,-228.55 467.31,-233.45"/>
+</g>
+<!-- nginx -->
+<g id="node11" class="node">
+<title>nginx</title>
+<path fill="#f1f5f9" stroke="#475569" d="M611.42,-139C611.42,-139 516.42,-139 516.42,-139 510.42,-139 504.42,-133 504.42,-127 504.42,-127 504.42,-115 504.42,-115 504.42,-109 510.42,-103 516.42,-103 516.42,-103 611.42,-103 611.42,-103 617.42,-103 623.42,-109 623.42,-115 623.42,-115 623.42,-127 623.42,-127 623.42,-133 617.42,-139 611.42,-139"/>
+<text text-anchor="middle" x="563.92" y="-124" font-family="DejaVu Sans" font-size="10.00">Nginx</text>
+<text text-anchor="middle" x="563.92" y="-113" font-family="DejaVu Sans" font-size="10.00">сайт и reverse proxy</text>
+</g>
+<!-- ui&#45;&gt;nginx -->
+<g id="edge14" class="edge">
+<title>ui&#45;&gt;nginx</title>
+<path fill="none" stroke="#64748b" d="M310.87,-212.96C364.65,-193.34 450.44,-162.04 506.73,-141.5"/>
+<polygon fill="#64748b" stroke="#64748b" points="507.71,-143.75 513.45,-139.05 506.03,-139.15 507.71,-143.75"/>
+<text text-anchor="middle" x="413.42" y="-187.8" font-family="DejaVu Sans" font-size="9.00">HTTPS / API</text>
+</g>
+<!-- formats&#45;&gt;cards -->
+<g id="edge5" class="edge">
+<title>formats&#45;&gt;cards</title>
+<path fill="none" stroke="#64748b" d="M813.52,-306.4C936.62,-307.13 1198.24,-308.69 1333.12,-309.5"/>
+<polygon fill="#64748b" stroke="#64748b" points="1333.22,-311.95 1340.24,-309.54 1333.25,-307.05 1333.22,-311.95"/>
+</g>
+<!-- local -->
+<g id="node6" class="node">
+<title>local</title>
+<path fill="#f1f5f9" stroke="#475569" d="M1702.42,-328C1702.42,-330.21 1674.41,-332 1639.92,-332 1605.44,-332 1577.42,-330.21 1577.42,-328 1577.42,-328 1577.42,-292 1577.42,-292 1577.42,-289.79 1605.44,-288 1639.92,-288 1674.41,-288 1702.42,-289.79 1702.42,-292 1702.42,-292 1702.42,-328 1702.42,-328"/>
+<path fill="none" stroke="#475569" d="M1702.42,-328C1702.42,-325.79 1674.41,-324 1639.92,-324 1605.44,-324 1577.42,-325.79 1577.42,-328"/>
+<text text-anchor="middle" x="1639.92" y="-313" font-family="DejaVu Sans" font-size="10.00">IndexedDB</text>
+<text text-anchor="middle" x="1639.92" y="-302" font-family="DejaVu Sans" font-size="10.00">локальные карточки</text>
+</g>
+<!-- cards&#45;&gt;local -->
+<g id="edge7" class="edge">
+<title>cards&#45;&gt;local</title>
+<path fill="none" stroke="#64748b" d="M1496.5,-310C1520.46,-310 1546.7,-310 1570.06,-310"/>
+<polygon fill="#64748b" stroke="#64748b" points="1570.21,-312.45 1577.21,-310 1570.21,-307.55 1570.21,-312.45"/>
+</g>
+<!-- ocr -->
+<g id="node8" class="node">
+<title>ocr</title>
+<path fill="#f1f5f9" stroke="#475569" d="M984.42,-224C984.42,-224 862.42,-224 862.42,-224 856.42,-224 850.42,-218 850.42,-212 850.42,-212 850.42,-200 850.42,-200 850.42,-194 856.42,-188 862.42,-188 862.42,-188 984.42,-188 984.42,-188 990.42,-188 996.42,-194 996.42,-200 996.42,-200 996.42,-212 996.42,-212 996.42,-218 990.42,-224 984.42,-224"/>
+<text text-anchor="middle" x="923.42" y="-209" font-family="DejaVu Sans" font-size="10.00">RapidOCR / ONNX Runtime</text>
+<text text-anchor="middle" x="923.42" y="-198" font-family="DejaVu Sans" font-size="10.00">DirectML / CPU</text>
+</g>
+<!-- material&#45;&gt;ocr -->
+<g id="edge9" class="edge">
+<title>material&#45;&gt;ocr</title>
+<path fill="none" stroke="#64748b" d="M653.75,-224.79C711.86,-220.72 787.11,-215.46 843.18,-211.54"/>
+<polygon fill="#64748b" stroke="#64748b" points="843.45,-213.98 850.27,-211.05 843.11,-209.09 843.45,-213.98"/>
+<text text-anchor="middle" x="745.42" y="-224.8" font-family="DejaVu Sans" font-size="9.00">изображения</text>
+</g>
+<!-- llm -->
+<g id="node9" class="node">
+<title>llm</title>
+<path fill="#f1f5f9" stroke="#475569" d="M1198.42,-258C1198.42,-258 1118.42,-258 1118.42,-258 1112.42,-258 1106.42,-252 1106.42,-246 1106.42,-246 1106.42,-234 1106.42,-234 1106.42,-228 1112.42,-222 1118.42,-222 1118.42,-222 1198.42,-222 1198.42,-222 1204.42,-222 1210.42,-228 1210.42,-234 1210.42,-234 1210.42,-246 1210.42,-246 1210.42,-252 1204.42,-258 1198.42,-258"/>
+<text text-anchor="middle" x="1158.42" y="-243" font-family="DejaVu Sans" font-size="10.00">LLM/VLM&#45;клиент</text>
+<text text-anchor="middle" x="1158.42" y="-232" font-family="DejaVu Sans" font-size="10.00">кэш OCR, пакеты</text>
+</g>
+<!-- material&#45;&gt;llm -->
+<g id="edge10" class="edge">
+<title>material&#45;&gt;llm</title>
+<path fill="none" stroke="#64748b" d="M653.64,-236.87C661.68,-237.3 669.7,-237.68 677.42,-238 835.54,-244.47 875.18,-243.44 1033.42,-245 1055.2,-245.21 1060.66,-245.72 1082.42,-245 1087.83,-244.82 1093.46,-244.57 1099.09,-244.27"/>
+<polygon fill="#64748b" stroke="#64748b" points="1099.36,-246.71 1106.21,-243.87 1099.08,-241.82 1099.36,-246.71"/>
+<text text-anchor="middle" x="923.42" y="-246.8" font-family="DejaVu Sans" font-size="9.00">текст / изображения</text>
+</g>
+<!-- ocr&#45;&gt;llm -->
+<g id="edge11" class="edge">
+<title>ocr&#45;&gt;llm</title>
+<path fill="none" stroke="#64748b" d="M996.55,-216.52C1029.6,-221.35 1068.26,-226.99 1099.39,-231.53"/>
+<polygon fill="#64748b" stroke="#64748b" points="1099.04,-233.96 1106.32,-232.54 1099.75,-229.11 1099.04,-233.96"/>
+<text text-anchor="middle" x="1057.92" y="-231.8" font-family="DejaVu Sans" font-size="9.00">OCR&#45;текст</text>
+</g>
+<!-- llm&#45;&gt;cards -->
+<g id="edge12" class="edge">
+<title>llm&#45;&gt;cards</title>
+<path fill="none" stroke="#64748b" d="M1210.7,-253.91C1248.85,-264.26 1301.44,-278.53 1344.03,-290.09"/>
+<polygon fill="#64748b" stroke="#64748b" points="1343.65,-292.52 1351.05,-291.99 1344.94,-287.79 1343.65,-292.52"/>
+<text text-anchor="middle" x="1259.42" y="-274.8" font-family="DejaVu Sans" font-size="9.00">карточки</text>
+</g>
+<!-- custom -->
+<g id="node16" class="node">
+<title>custom</title>
+<path fill="#ffffff" stroke="#475569" d="M1516.42,-172C1516.42,-172 1320.42,-172 1320.42,-172 1314.42,-172 1308.42,-166 1308.42,-160 1308.42,-160 1308.42,-148 1308.42,-148 1308.42,-142 1314.42,-136 1320.42,-136 1320.42,-136 1516.42,-136 1516.42,-136 1522.42,-136 1528.42,-142 1528.42,-148 1528.42,-148 1528.42,-160 1528.42,-160 1528.42,-166 1522.42,-172 1516.42,-172"/>
+<text text-anchor="middle" x="1418.42" y="-157" font-family="DejaVu Sans" font-size="10.00">OpenAI&#45;совместимый API пользователя</text>
+<text text-anchor="middle" x="1418.42" y="-146" font-family="DejaVu Sans" font-size="10.00">(локальный или удалённый)</text>
+</g>
+<!-- llm&#45;&gt;custom -->
+<g id="edge13" class="edge">
+<title>llm&#45;&gt;custom</title>
+<path fill="none" stroke="#64748b" d="M1195.67,-221.92C1225.36,-207.73 1268.78,-188.37 1308.42,-176 1310.64,-175.31 1312.88,-174.64 1315.15,-173.98"/>
+<polygon fill="#64748b" stroke="#64748b" points="1315.94,-176.3 1322.02,-172.06 1314.61,-171.58 1315.94,-176.3"/>
+<text text-anchor="middle" x="1259.42" y="-204.8" font-family="DejaVu Sans" font-size="9.00">генерация</text>
+</g>
+<!-- web&#45;&gt;nginx -->
+<g id="edge15" class="edge">
+<title>web&#45;&gt;nginx</title>
+<path fill="none" stroke="#64748b" d="M352.7,-121C399.23,-121 454.77,-121 497.07,-121"/>
+<polygon fill="#64748b" stroke="#64748b" points="497.27,-123.45 504.27,-121 497.27,-118.55 497.27,-123.45"/>
+<text text-anchor="middle" x="413.42" y="-123.8" font-family="DejaVu Sans" font-size="9.00">HTTPS / API</text>
+</g>
+<!-- api -->
+<g id="node12" class="node">
+<title>api</title>
+<path fill="#f1f5f9" stroke="#475569" d="M997.42,-142.5C997.42,-142.5 849.42,-142.5 849.42,-142.5 843.42,-142.5 837.42,-136.5 837.42,-130.5 837.42,-130.5 837.42,-111.5 837.42,-111.5 837.42,-105.5 843.42,-99.5 849.42,-99.5 849.42,-99.5 997.42,-99.5 997.42,-99.5 1003.42,-99.5 1009.42,-105.5 1009.42,-111.5 1009.42,-111.5 1009.42,-130.5 1009.42,-130.5 1009.42,-136.5 1003.42,-142.5 997.42,-142.5"/>
+<text text-anchor="middle" x="923.42" y="-129.5" font-family="DejaVu Sans" font-size="10.00">FastAPI</text>
+<text text-anchor="middle" x="923.42" y="-118.5" font-family="DejaVu Sans" font-size="10.00">авторизация, синхронизация,</text>
+<text text-anchor="middle" x="923.42" y="-107.5" font-family="DejaVu Sans" font-size="10.00">очередь LLM, тарифы</text>
+</g>
+<!-- nginx&#45;&gt;api -->
+<g id="edge16" class="edge">
+<title>nginx&#45;&gt;api</title>
+<path fill="none" stroke="#64748b" d="M623.56,-121C679.65,-121 765.12,-121 830.31,-121"/>
+<polygon fill="#64748b" stroke="#64748b" points="830.36,-123.45 837.36,-121 830.36,-118.55 830.36,-123.45"/>
+</g>
+<!-- db -->
+<g id="node13" class="node">
+<title>db</title>
+<path fill="#f1f5f9" stroke="#475569" d="M1193.42,-135.73C1193.42,-137.53 1177.74,-139 1158.42,-139 1139.11,-139 1123.42,-137.53 1123.42,-135.73 1123.42,-135.73 1123.42,-106.27 1123.42,-106.27 1123.42,-104.47 1139.11,-103 1158.42,-103 1177.74,-103 1193.42,-104.47 1193.42,-106.27 1193.42,-106.27 1193.42,-135.73 1193.42,-135.73"/>
+<path fill="none" stroke="#475569" d="M1193.42,-135.73C1193.42,-133.92 1177.74,-132.45 1158.42,-132.45 1139.11,-132.45 1123.42,-133.92 1123.42,-135.73"/>
+<text text-anchor="middle" x="1158.42" y="-118.5" font-family="DejaVu Sans" font-size="10.00">PostgreSQL</text>
+</g>
+<!-- api&#45;&gt;db -->
+<g id="edge17" class="edge">
+<title>api&#45;&gt;db</title>
+<path fill="none" stroke="#64748b" d="M1009.53,-121C1045.84,-121 1086.55,-121 1116.05,-121"/>
+<polygon fill="#64748b" stroke="#64748b" points="1116.3,-123.45 1123.3,-121 1116.3,-118.55 1116.3,-123.45"/>
+</g>
+<!-- bridge -->
+<g id="node14" class="node">
+<title>bridge</title>
+<path fill="#f1f5f9" stroke="#475569" d="M282.92,-52C282.92,-52 237.92,-52 237.92,-52 231.92,-52 225.92,-46 225.92,-40 225.92,-40 225.92,-28 225.92,-28 225.92,-22 231.92,-16 237.92,-16 237.92,-16 282.92,-16 282.92,-16 288.92,-16 294.92,-22 294.92,-28 294.92,-28 294.92,-40 294.92,-40 294.92,-46 288.92,-52 282.92,-52"/>
+<text text-anchor="middle" x="260.42" y="-31.5" font-family="DejaVu Sans" font-size="10.00">LLM Bridge</text>
+</g>
+<!-- bridge&#45;&gt;nginx -->
+<g id="edge18" class="edge">
+<title>bridge&#45;&gt;nginx</title>
+<path fill="none" stroke="#64748b" d="M295.13,-43.73C343.89,-57.79 435.05,-84.1 497.34,-102.07"/>
+<polygon fill="#64748b" stroke="#64748b" points="497,-104.53 504.41,-104.11 498.36,-99.82 497,-104.53"/>
+<text text-anchor="middle" x="413.42" y="-89.8" font-family="DejaVu Sans" font-size="9.00">задания / отчёт</text>
+</g>
+<!-- model -->
+<g id="node15" class="node">
+<title>model</title>
+<path fill="#f1f5f9" stroke="#475569" d="M630.42,-52C630.42,-52 497.42,-52 497.42,-52 491.42,-52 485.42,-46 485.42,-40 485.42,-40 485.42,-28 485.42,-28 485.42,-22 491.42,-16 497.42,-16 497.42,-16 630.42,-16 630.42,-16 636.42,-16 642.42,-22 642.42,-28 642.42,-28 642.42,-40 642.42,-40 642.42,-46 636.42,-52 630.42,-52"/>
+<text text-anchor="middle" x="563.92" y="-31.5" font-family="DejaVu Sans" font-size="10.00">LM Studio / модель LLM/VLM</text>
+</g>
+<!-- bridge&#45;&gt;model -->
+<g id="edge19" class="edge">
+<title>bridge&#45;&gt;model</title>
+<path fill="none" stroke="#64748b" d="M295.13,-34C339.06,-34 417.42,-34 478.07,-34"/>
+<polygon fill="#64748b" stroke="#64748b" points="478.37,-36.45 485.37,-34 478.37,-31.55 478.37,-36.45"/>
+<text text-anchor="middle" x="413.42" y="-36.8" font-family="DejaVu Sans" font-size="9.00">генерация</text>
+</g>
+</g>
+</svg>
